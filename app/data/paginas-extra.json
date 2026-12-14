@@ -1,0 +1,75 @@
+{
+  "servicios": {
+    "modalidades": [
+      {
+        "letra": "A",
+        "titulo": "Diagnóstico puntual",
+        "texto": "Revisión de fuentes, procesos y riesgos, con un plan priorizado de acciones."
+      },
+      {
+        "letra": "B",
+        "titulo": "Proyecto cerrado",
+        "texto": "Alcance, entregables y fechas acordados de antemano, con fases que solo se cierran al cumplir su criterio de salida."
+      },
+      {
+        "letra": "C",
+        "titulo": "Acompañamiento continuo",
+        "texto": "Mantenimiento, evolución y soporte del ecosistema de datos de forma recurrente."
+      }
+    ]
+  },
+  "sobre_mi": {
+    "trayectoria": [
+      {
+        "fechas": "OCT 2026 — hoy",
+        "cargo": "Líder de Ciencia de Datos y TaxOps",
+        "detalle": "Grupo Kaizen · Data Warehouse, BI y operaciones tributarias para clientes como SIRUMATEK"
+      },
+      {
+        "fechas": "2025 — hoy [confirmar]",
+        "cargo": "Creador de DataX",
+        "detalle": "Producto propio · motor de conciliación de la recaudación para la Oficina Nacional del Tesoro"
+      },
+      {
+        "fechas": "2026",
+        "cargo": "Cofundador de El Renglón",
+        "detalle": "Proyecto propio con un equipo de colegas · desarrollador y especialista de negocio"
+      },
+      {
+        "fechas": "ABR 2026 — SEP 2026",
+        "cargo": "Coordinador del Área de Ciencia de Datos",
+        "detalle": "SENIAT · Equipo multidisciplinario de 5 a 6 profesionales"
+      },
+      {
+        "fechas": "OCT 2023 — JUL 2026",
+        "cargo": "Ingeniero de datos",
+        "detalle": "SENIAT · DataOps, procesos ETL, infraestructura y bases de datos críticas"
+      },
+      {
+        "fechas": "MAY 2023 — SEP 2023",
+        "cargo": "Ingeniero de prácticas",
+        "detalle": "SENIAT · Co-desarrollador, Data Analyst y Dev-Ops"
+      },
+      {
+        "fechas": "2014 — 2023",
+        "cargo": "Ingeniería en Sistemas",
+        "detalle": "Universidad Nacional Experimental Politécnica «Antonio José de Sucre» (UNEXPO)"
+      }
+    ],
+    "herramientas": [
+      { "area": "Datos", "lista": "Oracle 19c · PostgreSQL · SQL · Python" },
+      { "area": "BI", "lista": "Metabase · StarBI/Vividime · Power BI · Grafana · Apache Superset" },
+      { "area": "DataOps", "lista": "Apache Airflow · Docker · Caddy · Linux · PM2" },
+      { "area": "Desarrollo", "lista": "Next.js · React · NestJS · TypeScript · Drizzle · Flutter · Laravel" },
+      { "area": "Integración", "lista": "Telegram Bot API · OpenAPI/Swagger · Odoo" }
+    ]
+  },
+  "contacto": {
+    "primer_mensaje": [
+      "Quién eres y en qué organización trabajas",
+      "Qué proceso o datos quieres ordenar",
+      "Qué sistemas usan hoy (Oracle, Odoo, Excel…)",
+      "Si tienes una fecha en mente"
+    ]
+  }
+}

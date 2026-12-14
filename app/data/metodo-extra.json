@@ -1,0 +1,49 @@
+{
+  "hero": {
+    "eyebrow": "Simulación en vivo · Replicación y Data Warehouse",
+    "titulo": "Mira cómo viaja el dato,",
+    "titulo_resaltado": "en tiempo real.",
+    "lead": "Cinco sistemas de origen se replican sin tocar la operación, pasan por una cola que no pierde nada y llegan a un Data Warehouse que solo publica cifras que cuadran. Cambia de escenario o provoca un incidente."
+  },
+  "nota_simulacion": "Simulación con datos inventados: los caudales, los RIF y los nombres de tablas son ilustrativos. Los componentes, el refresco de las 03:00, las 37 vistas y el control de conteos y sumas son los de un proyecto real.",
+  "metodo": {
+    "eyebrow": "Método · el recorrido paso a paso",
+    "titulo": "Seis pasos, de la fuente a la decisión",
+    "boton": "Ver el caso real",
+    "pista": "toca un paso o sigue bajando"
+  },
+  "seguir_un_dato": {
+    "eyebrow": "Sigue un dato · ejemplo ficticio",
+    "titulo": "El viaje de un pago, del portal al tablero",
+    "texto": "Un pago registrado en el portal de una alcaldía, capa por capa. Los datos son inventados."
+  },
+  "confiabilidad": {
+    "eyebrow": "Confiabilidad",
+    "titulo": "Qué pasa cuando algo falla",
+    "texto": "Un Data Warehouse se juzga por cómo se comporta en un mal día.",
+    "ventanas_eyebrow": "El ritmo del almacén",
+    "ventanas_titulo": "Tres ventanas de trabajo"
+  },
+  "fases": {
+    "eyebrow": "Pase a producción",
+    "titulo": "Cinco fases, cada una con criterio de salida",
+    "texto": "Una fase termina solo cuando se cumple su criterio. Tu equipo participa desde la fase 0."
+  },
+  "aplicado": {
+    "eyebrow": "Lo apliqué en",
+    "titulo": "Data Warehouse para alcaldías de todo el país",
+    "texto": "6 fuentes integradas, 30 millones de filas del padrón cruzadas y 37 vistas materializadas con refresco diario, sobre Oracle 19c.",
+    "boton": "Ver el caso SIRUMATEK",
+    "caso": "sirumatek",
+    "cifras": [
+      { "valor": "6", "texto": "fuentes integradas" },
+      { "valor": "30 M", "texto": "filas cruzadas" },
+      { "valor": "37", "texto": "vistas con refresco diario" },
+      { "valor": "67", "texto": "alcaldías con acceso seguro" }
+    ]
+  },
+  "cta": {
+    "titulo": "¿Quieres un Data Warehouse en el que se pueda confiar?",
+    "texto": "Cuéntame el contexto y te respondo con un diagnóstico de alcance antes de proponer cualquier cosa."
+  }
+}

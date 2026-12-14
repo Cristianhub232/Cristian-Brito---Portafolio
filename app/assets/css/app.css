@@ -1,0 +1,107 @@
+/*
+ * Estilos propios de la app Nuxt. El diseño público vive en diseno.css (exportado
+ * del lienzo, scoped a .page). Aquí va solo lo que añade la app: transiciones,
+ * accesibilidad y el portal privado.
+ */
+
+html { background: #0A0B0D; }
+html:has(.page.light) { background: #F3F4F6; }
+body { margin: 0; }
+
+/* ── Transición entre páginas (View Transitions, del Scroll Saga Kit) ── */
+:root { --vt-out: .35s; --vt-in: .45s; --vt-in-delay: .05s; --ease-out: cubic-bezier(.77, 0, .18, 1); }
+::view-transition-old(root) { animation: vt-out var(--vt-out) var(--ease-out) both; }
+::view-transition-new(root) { animation: vt-in var(--vt-in) var(--ease-out) var(--vt-in-delay) both; }
+@keyframes vt-out { to { opacity: 0; } }
+@keyframes vt-in { from { opacity: 0; } }
+
+/* ── Accesibilidad ── */
+.saltar { position: absolute; left: 12px; top: -60px; z-index: 300; padding: 10px 14px; background: var(--page-accent); color: #0A0B0D; font-weight: 700; font-size: 14px; }
+.saltar:focus { top: 12px; }
+.page :focus-visible { outline: 2px solid var(--page-accent); outline-offset: 3px; }
+
+/* Botón de acceso privado en la cabecera */
+.page .tb-acceso { margin-left: 6px; padding: 0 12px; }
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+
+/* ════════════════════════════════════════════════════════════════════
+   Portal privado y login. Usa los mismos tokens que el sitio (.page).
+   ════════════════════════════════════════════════════════════════════ */
+.pt { min-height: 100vh; display: grid; grid-template-columns: 248px minmax(0, 1fr); }
+.pt-side { border-right: 1px solid var(--page-border); background: var(--page-surface); padding: 22px 16px; display: flex; flex-direction: column; gap: 22px; position: sticky; top: 0; height: 100vh; }
+.pt-side .marca { display: flex; align-items: center; gap: 12px; }
+.pt-side .marca small { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--page-muted); }
+.pt-nav { display: flex; flex-direction: column; gap: 2px; }
+.pt-nav a { display: flex; align-items: center; gap: 10px; padding: 10px 12px; font-size: 14.5px; color: var(--page-muted); border-left: 2px solid transparent; }
+.pt-nav a:hover { color: var(--page-text); background: var(--page-row-hover); }
+.pt-nav a.on { color: var(--page-text); border-left-color: var(--page-accent); background: var(--page-row-hover); }
+.pt-nav .grupo { font-family: var(--mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--page-gold); padding: 14px 12px 6px; }
+.pt-user { margin-top: auto; border-top: 1px solid var(--page-border); padding-top: 16px; display: flex; flex-direction: column; gap: 10px; font-size: 13.5px; }
+.pt-user b { font-weight: 600; }
+.pt-main { min-width: 0; }
+.pt-top { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; padding: 0 clamp(20px, 3vw, 36px); border-bottom: 1px solid var(--page-border); }
+.pt-body { padding: clamp(20px, 3vw, 36px); display: flex; flex-direction: column; gap: 28px; }
+
+.rol { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border: 1px solid var(--control-border); font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+.rol.admin { border-color: var(--page-accent); color: var(--page-accent); }
+
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); border: 1px solid var(--page-border); }
+.tarjeta { padding: 22px; border-left: 1px solid var(--page-border); display: flex; flex-direction: column; gap: 10px; }
+.tarjeta:first-child { border-left: 0; }
+.tarjeta b { font-family: var(--font-display); font-size: 34px; font-weight: 600; line-height: 1; }
+.tarjeta .estado { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--page-muted); }
+
+.tabla { width: 100%; border-collapse: collapse; font-size: 14px; }
+.tabla th { text-align: left; font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--page-muted); padding: 10px 12px; border-bottom: 1px solid var(--page-border); }
+.tabla td { padding: 12px; border-bottom: 1px solid var(--page-border); }
+.tabla tr:hover td { background: var(--page-row-hover); }
+
+/* Formularios */
+.campo { display: flex; flex-direction: column; gap: 7px; }
+.campo label { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--page-gold); }
+.campo input, .campo select, .campo textarea {
+  min-height: 46px; padding: 0 14px; border: 1px solid var(--control-border); background: var(--page-bg);
+  color: var(--page-text); font: inherit; font-size: 15px; border-radius: 0;
+}
+.campo textarea { padding: 12px 14px; min-height: 110px; }
+.campo input:focus, .campo select:focus, .campo textarea:focus { outline: none; border-color: var(--page-accent); box-shadow: 0 0 0 3px var(--page-accent-soft); }
+.aviso { padding: 12px 14px; border: 1px solid var(--page-border); border-left: 3px solid var(--page-accent); background: var(--page-accent-soft); font-size: 14px; }
+.aviso.ok { border-left-color: var(--ok); background: color-mix(in srgb, var(--ok) 10%, transparent); }
+
+/* Login */
+.login { min-height: calc(100vh - 77px); display: grid; place-items: center; padding: 48px 20px; }
+.login-caja { width: min(440px, 100%); padding: 34px; background: var(--page-surface); display: flex; flex-direction: column; gap: 20px; }
+.login-caja form { display: flex; flex-direction: column; gap: 16px; }
+
+@media (max-width: 860px) {
+  .pt { grid-template-columns: 1fr; }
+  .pt-side { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--page-border); }
+  .tarjeta { border-left: 0; border-top: 1px solid var(--page-border); }
+  .tarjeta:first-child { border-top: 0; }
+}
+
+/* El portal no recorta su contenido (permite la barra lateral fija) */
+.page.portal-page { overflow: visible; }
+
+/* ── Foto de perfil ──────────────────────────────────────────────
+   La foto actual es un recorte circular de LinkedIn con esquinas grises.
+   En vez de estirarla a un rectángulo (se veían las esquinas), se muestra
+   como círculo a propósito, con doble anillo al estilo del diseño.
+   Si algún día cambias a una foto rectangular, borra este bloque. */
+.page .pcard { grid-template-columns: 158px minmax(0, 1fr); }
+.page .pcard img {
+  width: 118px; height: 118px; min-height: 0; aspect-ratio: 1;
+  align-self: center; justify-self: center;
+  border-radius: 50%; clip-path: circle(48.5%); object-fit: cover;
+  border-right: 0; outline: 1px solid var(--page-border); outline-offset: 6px;
+}
+.page .pcard:hover img { outline-color: var(--page-accent); }
+.page .pcard .pi { border-left: 1px solid var(--page-border); }
+@media (max-width: 980px) {
+  .page .pcard { grid-template-columns: 1fr; }
+  .page .pcard img { width: 132px; height: 132px; margin: 26px auto; border-bottom: 0; }
+  .page .pcard .pi { border-left: 0; border-top: 1px solid var(--page-border); }
+}

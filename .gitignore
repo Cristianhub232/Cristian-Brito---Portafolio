@@ -1,0 +1,14 @@
+node_modules
+.nuxt
+.output
+.data
+.env
+storage/*
+!storage/.gitkeep
+*.zip
+dist
+
+# Personales / locales
+.claude/
+WhatsApp Image*
+*.jpeg

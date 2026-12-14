@@ -1,0 +1,1030 @@
+{
+  "perfil": {
+    "nombre": "Ing. Cristian Giovanni Brito Arellano",
+    "rol": "Ingeniero de datos · Líder de Ciencia de Datos y TaxOps (Grupo Kaizen)",
+    "especialidad": "Datos fiscales y tributarios",
+    "sectores": [
+      "Gobierno",
+      "Startups"
+    ],
+    "base": "Caracas, Venezuela",
+    "whatsapp": "+58 424 179 2088",
+    "whatsapp_link": "https://wa.me/584241792088",
+    "correo": "crisarelia1964@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/cristian-giovanni-brito-842535269",
+    "foto": "cristian-foto.png"
+  },
+  "cifras_portada": [
+    {
+      "valor": "30 M",
+      "texto": "filas del padrón tributario integradas en un Data Warehouse"
+    },
+    {
+      "valor": "67",
+      "texto": "alcaldías con acceso seguro a sus tableros"
+    },
+    {
+      "valor": "8",
+      "texto": "tableros replicados en cada región del SENIAT"
+    },
+    {
+      "valor": "2",
+      "texto": "productos de startup en producción en 2026"
+    }
+  ],
+  "casos": [
+    {
+      "slug": "seniat",
+      "n": "01",
+      "group": "gobierno",
+      "eyebrow": "Institución gubernamental · Administración tributaria nacional",
+      "title": "Ecosistema de tableros tributarios en Metabase",
+      "short": "Tableros de inteligencia tributaria por región para el SENIAT.",
+      "cliente": "SENIAT · Servicio Nacional Integrado de Administración Aduanera y Tributaria",
+      "rol": "Coordinador del Área de Ciencia de Datos, al frente de un equipo de 5 a 6 personas (ingenieros, desarrolladores y especialistas tributarios)",
+      "periodo": "2023 – 2026 [confirmar fechas exactas]",
+      "tools": "Metabase · Oracle · PostgreSQL · SQL · Python",
+      "link": null,
+      "resumen": "Diseñé y lideré el ecosistema de inteligencia de negocios del SENIAT en Metabase: 8 tableros temáticos replicados para cada Gerencia Regional de Tributos. Con ellos se sigue el cumplimiento declarativo, la recaudación, los compromisos de pago y la migración a facturación homologada, y se llega a la ficha 360° de cualquier contribuyente con un clic.",
+      "stats": [
+        [
+          "8",
+          "tableros temáticos replicados por región"
+        ],
+        [
+          "[N]",
+          "gerencias regionales usando los tableros [confirmar]"
+        ],
+        [
+          "46",
+          "páginas de catálogo, más un curso para el equipo"
+        ]
+      ],
+      "reto": [
+        "La información tributaria estaba repartida en varias fuentes: contribuyentes, declaraciones, pagos, compromisos de pago, facturación y formularios.",
+        "Cada región necesitaba ver solo lo suyo, y la edición libre de Metabase no tiene seguridad por fila."
+      ],
+      "solucion": [
+        [
+          null,
+          [
+            "Una colección por región: cada Gerencia Regional tiene su modelo de datos, sus 8 tableros y las preguntas que los alimentan. El acceso se controla con los permisos de cada colección, sin licencias adicionales.",
+            "Nombres estándar «[Tablero] GRTI [Región]»: con ellos, la búsqueda global encuentra el tablero de cualquier región.",
+            "Ficha 360° desde cualquier RIF: en cualquier listado, el RIF es un enlace a «Análisis del Contribuyente» con la ficha ya cargada.",
+            "Diseño consistente: indicadores arriba, filtros en barra, detalle en pestañas y exportación a Excel, CSV y PDF."
+          ]
+        ],
+        [
+          "Los 8 tableros",
+          [
+            "Declaraciones · Sistemas de Facturación · Recaudación · Compromisos de Pago · Contribuyentes Especiales · Contribuyentes Ordinarios · Análisis del Contribuyente · Formularios e Impuestos."
+          ]
+        ]
+      ],
+      "resultados": [
+        "Seguimiento del cumplimiento: declaraciones en cero, días sin declarar y contribuyentes sin declaraciones.",
+        "Recaudación en bolívares y dólares por banco, por forma de pago y por mejores pagadores.",
+        "Mapa por región del avance de la migración a software de facturación homologado.",
+        "Catálogo de Dashboards Tributarios v2.0: 46 páginas con la ficha de cada tablero y 29 mejoras propuestas, 8 de ellas de prioridad alta.",
+        "Curso «Dominio de Dashboards de Metabase» en el Moodle institucional."
+      ],
+      "nota": "Los datos de contribuyentes (RIF, razón social, contactos, direcciones) están difuminados. Las cifras agregadas son de noviembre de 2025 y solo ilustran el diseño.",
+      "imagenes": [
+        {
+          "archivo": "seniat-01-coleccion-regional.jpg",
+          "pie": "Una colección por región: modelo de datos, 8 tableros y sus preguntas"
+        },
+        {
+          "archivo": "seniat-02-declaraciones-indicadores.jpg",
+          "pie": "Indicadores de cumplimiento declarativo"
+        },
+        {
+          "archivo": "seniat-03-facturacion-migracion.jpg",
+          "pie": "Avance de la migración a facturación homologada"
+        },
+        {
+          "archivo": "seniat-04-facturacion-mapa-region.jpg",
+          "pie": "Mapa regional de clientes de software de facturación"
+        },
+        {
+          "archivo": "seniat-05-recaudacion-indicadores.jpg",
+          "pie": "Recaudación en bolívares y dólares"
+        },
+        {
+          "archivo": "seniat-06-mejores-pagadores.jpg",
+          "pie": "Mejores pagadores, con enlace a la ficha"
+        },
+        {
+          "archivo": "seniat-07-compromisos-pago.jpg",
+          "pie": "Compromisos de pago especiales y ordinarios"
+        },
+        {
+          "archivo": "seniat-08-contribuyentes-especiales.jpg",
+          "pie": "Indicadores clicables de contribuyentes especiales"
+        },
+        {
+          "archivo": "seniat-09-ficha-360-contribuyente.jpg",
+          "pie": "Ficha 360° del contribuyente"
+        },
+        {
+          "archivo": "seniat-10-formas-presupuestarias.jpg",
+          "pie": "Declaraciones por forma presupuestaria"
+        }
+      ],
+      "visor": {
+        "nombre": "SENIAT",
+        "imagen": "seniat-04-facturacion-mapa-region.jpg",
+        "dato": "8",
+        "dato_texto": "tableros temáticos replicados por región",
+        "grupo": "Gobierno",
+        "herramientas": "Metabase · Oracle · PostgreSQL · SQL"
+      }
+    },
+    {
+      "slug": "sirumatek",
+      "n": "02",
+      "group": "gobierno",
+      "eyebrow": "Sector público · Tributación municipal · vía Grupo Kaizen",
+      "title": "Data Warehouse y tableros de inteligencia fiscal municipal",
+      "short": "Data Warehouse en Oracle, tableros en Metabase y migración a StarBI para SIGAT.",
+      "cliente": "SIRUMATEK, empresa del sistema de gestión tributaria municipal SIGAT, usado por decenas de alcaldías · a través de Grupo Kaizen",
+      "rol": "Ingeniero de datos y BI: arquitectura del Data Warehouse, tableros en Metabase y StarBI y documentación técnica",
+      "periodo": "Octubre – diciembre de 2026 [confirmar]",
+      "tools": "Oracle 19c · SQL · Python · Metabase · StarBI (Vividime) · PostgreSQL",
+      "link": null,
+      "resumen": "Construí un Data Warehouse en Oracle que integra seis fuentes —SIGAT, Parafiscal, censos, Alcaldía Web, Gobernación Web y el padrón del SENIAT— con 30 millones de filas. Sobre él diseñé los tableros que miden las cuatro brechas fiscales de las alcaldías: quién no está inscrito, quién no declara, quién declara de menos y quién no paga. Primero los hice en Metabase y luego los llevé a StarBI, la plataforma que el cliente comercializa.",
+      "stats": [
+        [
+          "6",
+          "fuentes integradas"
+        ],
+        [
+          "30 M",
+          "filas del padrón cruzadas"
+        ],
+        [
+          "67",
+          "alcaldías con acceso seguro a sus datos"
+        ],
+        [
+          "4",
+          "brechas fiscales medidas"
+        ]
+      ],
+      "reto": [
+        "Cada alcaldía tiene su propia base y los datos de otras fuentes (SENIAT, Parafiscal, censos) nunca se habían cruzado.",
+        "Los cruces son pesados: recorrer 30 millones de filas en cada apertura de un tablero no era viable."
+      ],
+      "solucion": [
+        [
+          null,
+          [
+            "Réplica verificada: SIGAT, Parafiscal, censos, Alcaldía Web y Gobernación Web replicados en Oracle. Cada tabla se valida contra su origen con conteos y sumas.",
+            "Área analítica (DWH_MART): 37 vistas materializadas, por brecha, ingresos, Gobernación Web y prospección, con refresco diario a las 03:00 y bitácora. El cálculo pesado se hace una vez por corte.",
+            "Referencias comunes: tasa oficial del BCV para expresar los montos en USD, clasificador armonizado de actividades económicas (Res. 011-2023) y catálogo geográfico de estados, municipios y parroquias.",
+            "Tableros en Metabase: alcaldías, ingresos, contribuyentes, las cuatro brechas, Gobernación Web y prospección comercial, cada uno con resumen y pestañas de detalle."
+          ]
+        ],
+        [
+          "Migración a StarBI",
+          [
+            "Ficha Municipal, Ficha 360° del contribuyente (seis módulos y 21 tablas con semáforos), Reportería de alcaldía (10 módulos) y Brechas Globales.",
+            "Plataforma puesta a punto: interfaz en español (960 equivalencias), usuarios y roles, base interna migrada de Derby a PostgreSQL, exportación a PDF reparada y plan de rendimiento.",
+            "Enlace público seguro: el tablero de contribuyentes se comparte con una clave por alcaldía, sin usuario ni contraseña. Está configurado para las 67 alcaldías activas."
+          ]
+        ],
+        [
+          "Las cuatro brechas",
+          [
+            "Registro: contribuyentes con actividad según otras fuentes que no están inscritos en la alcaldía.",
+            "Declaración: licencias de actividades económicas activas que no declaran.",
+            "Veracidad: indicios de subdeclaración al comparar con ISLR, IVA y nómina INCES.",
+            "Pago: deuda pendiente, quién debe, cuánto y desde cuándo."
+          ]
+        ]
+      ],
+      "resultados": [
+        "6 fuentes integradas y 30 millones de filas del padrón cruzadas.",
+        "37 vistas materializadas con refresco diario y control de calidad contra el origen.",
+        "4 brechas fiscales con tablero propio, en Metabase y en StarBI.",
+        "4 tableros prioritarios reconstruidos en StarBI y la plataforma puesta a punto en español.",
+        "Enlace público con clave por alcaldía, configurado para las 67 alcaldías activas.",
+        "El proceso completo, paso a paso, está en la página «Método»."
+      ],
+      "nota": "Las capturas con cifras reales del cliente se publicarán cuando haya autorización. Mientras tanto, el diagrama de arriba resume la arquitectura.",
+      "arch": [
+        [
+          "Fuentes",
+          [
+            "SIGAT Core",
+            "Parafiscal",
+            "Censos",
+            "Alcaldía Web y Gobernación Web",
+            "Padrón del SENIAT (por lote)"
+          ]
+        ],
+        [
+          "Captura y cola",
+          [
+            "Debezium: carga inicial y cambios continuos",
+            "Apache Kafka: un tópico por tabla"
+          ]
+        ],
+        [
+          "Oracle 19c",
+          [
+            "Esquemas espejo con columnas de control",
+            "DWH_MART: 37 vistas, refresco a las 03:00"
+          ]
+        ],
+        [
+          "Consumo y control",
+          [
+            "Metabase y StarBI",
+            "Conteos y sumas contra el origen",
+            "Monitoreo con Prometheus y Grafana"
+          ]
+        ]
+      ],
+      "imagenes": [
+        {
+          "archivo": "sirumatek-10-starbi-reporteria-bermudez.jpg",
+          "pie": "StarBI: menú de la reportería municipal"
+        }
+      ],
+      "visor": {
+        "nombre": "SIRUMATEK",
+        "imagen": "sirumatek-10-starbi-reporteria-bermudez.jpg",
+        "dato": "6",
+        "dato_texto": "fuentes integradas",
+        "grupo": "Gobierno",
+        "herramientas": "Oracle 19c · SQL · Python · Metabase"
+      }
+    },
+    {
+      "slug": "datax",
+      "n": "03",
+      "group": "gobierno",
+      "eyebrow": "Producto propio · Tesorería nacional",
+      "title": "DataX: motor de conciliación y control de la recaudación",
+      "short": "Producto propio que automatiza la liquidación de la recaudación en el SIGECOF de la ONT.",
+      "cliente": "Oficina Nacional del Tesoro (ONT), sobre su sistema SIGECOF",
+      "rol": "Creador del producto: arquitectura, desarrollo, despliegue y documentación",
+      "periodo": "2025 – presente [confirmar]",
+      "tools": "Next.js · React · TypeScript · NestJS · Oracle (SIGECOF) · PostgreSQL · Metabase · Telegram Bot API · PM2",
+      "link": [
+        "Presentación pública",
+        "https://presentacion-ont.netlify.app/"
+      ],
+      "resumen": "DataX es un producto propio, desarrollado bajo la marca Datax. En la Oficina Nacional del Tesoro (en pantalla, SIRONT) automatiza la liquidación de la recaudación tributaria en el SIGECOF: toma las planillas que los bancos y el SENIAT reportan cada día, les asigna la partida presupuestaria según reglas aprobadas, verifica que cada lote cuadre al céntimo y avanza los expedientes hasta su validación.",
+      "stats": [
+        [
+          "16.500+",
+          "expedientes represados al empezar (sep. 2026)"
+        ],
+        [
+          "[N]",
+          "expedientes conciliados con DataX [confirmar]"
+        ],
+        [
+          "< 20 ms",
+          "por operación unitaria"
+        ],
+        [
+          "15",
+          "módulos de SIRONT v1 en producción [confirmar]"
+        ]
+      ],
+      "reto": [
+        "Los analistas imputaban a mano, planilla por planilla, la partida presupuestaria de cada pago.",
+        "Las planillas sin partida evidente quedaban estancadas: a septiembre de 2026 había más de 16.500 expedientes abiertos en una sola bandeja.",
+        "Lotes ya pagados seguían como pendientes y no pasaban a validación.",
+        "No había una vista consolidada de quién tenía cada expediente ni en qué estado estaba."
+      ],
+      "solucion": [
+        [
+          "Fase 2 · Conciliación (en producción)",
+          [
+            "Conciliación automática con un catálogo de reglas aprobado, incluido el prorrateo entre varias partidas.",
+            "Cierre y avance a validación de los expedientes completamente conciliados.",
+            "Depuración, con autorización y registro, de formas que no son tributarias.",
+            "Reasignación de la carga entre conciliadores y medición de productividad por hora y por transcriptor.",
+            "Bot institucional de Telegram y asistente de consulta para operar sin entrar a la aplicación."
+          ]
+        ],
+        [
+          "Fase 3 · Revisión y validación (en curso)",
+          [
+            "Catálogo nocturno de expedientes por auditar, con estados y bitácora.",
+            "Reasignación por banco (un validador por banco y mes), con simulación previa.",
+            "Gestión de usuarios de SIGECOF por fase, con alertas.",
+            "Cruce con la API del SENIAT para certificar lo recaudado."
+          ]
+        ],
+        [
+          "Arquitectura",
+          [
+            "Interfaz en Next.js con React y Tailwind; API en NestJS con autenticación JWT y pool de conexiones a Oracle.",
+            "Registro de auditoría en PostgreSQL, tareas desatendidas con PM2 y tableros de Metabase para detectar cuellos de botella.",
+            "Todo se prueba en el ambiente de calidad antes de pasar a producción, con cuentas separadas para lectura y operación."
+          ]
+        ],
+        [
+          "Antecedente: SIRONT v1",
+          [
+            "15 módulos en producción: reportes de cierre, notas de crédito, gestión de formas y empresas petroleras, entre otros.",
+            "Pre-cierre automatizado sobre más de 43 millones de planillas en bases particionadas por año [confirmar].",
+            "Dashboards de Metabase embebidos y bot de monitoreo 24/7."
+          ]
+        ]
+      ],
+      "resultados": [
+        "Menos trabajo manual y menos errores en la imputación de la recaudación.",
+        "Expedientes que avanzan: se reduce el represamiento en conciliación y validación.",
+        "Control y trazabilidad: quién hizo qué, cuándo y sobre qué expediente.",
+        "Base para certificar los ingresos al cruzar con el SENIAT."
+      ],
+      "nota": "Pendiente: capturas de DataX v4 (conciliación masiva, auditoría, reasignación y usuarios por fase). El reporte de cierre con montos del Tesoro queda fuera hasta tener autorización.",
+      "arch": [
+        [
+          "Entradas",
+          [
+            "Planillas reportadas por los bancos",
+            "Reportes diarios del SENIAT"
+          ]
+        ],
+        [
+          "Motor DataX",
+          [
+            "Catálogo de reglas aprobado",
+            "Prorrateo entre partidas",
+            "Cuadre al céntimo por lote"
+          ]
+        ],
+        [
+          "SIGECOF · Oracle",
+          [
+            "Imputación de la partida",
+            "Expedientes que avanzan a validación"
+          ]
+        ],
+        [
+          "Control",
+          [
+            "Auditoría en PostgreSQL",
+            "Tableros de Metabase",
+            "Bot institucional de Telegram"
+          ]
+        ]
+      ],
+      "imagenes": [
+        {
+          "archivo": "datax-02-siront-inicio.jpg",
+          "pie": "Pantalla de inicio de SIRONT"
+        },
+        {
+          "archivo": "datax-04-siront-notas-credito.jpg",
+          "pie": "Notas de crédito por fecha y banco"
+        },
+        {
+          "archivo": "datax-05-siront-gestion-formas.jpg",
+          "pie": "Catálogo de formas tributarias"
+        }
+      ],
+      "visor": {
+        "nombre": "DataX",
+        "imagen": "datax-05-siront-gestion-formas.jpg",
+        "dato": "16.500+",
+        "dato_texto": "expedientes represados al empezar (sep. 2026)",
+        "grupo": "Gobierno",
+        "herramientas": "Next.js · React · TypeScript · NestJS"
+      }
+    },
+    {
+      "slug": "levante",
+      "n": "04",
+      "group": "startup",
+      "eyebrow": "Startup de Grupo Kaizen · Control aduanero",
+      "title": "Levante: control aduanero en tiempo real, desde el campo",
+      "short": "Startup de Grupo Kaizen: control aduanero en tiempo real, incluso sin conexión.",
+      "cliente": "Startup de Grupo Kaizen que busca hacer más eficientes los procesos aduaneros",
+      "rol": "Desarrollador y especialista de negocio",
+      "periodo": "2026 · en línea desde el 15/11/2026",
+      "tools": "Next.js 16 · TypeScript · PostgreSQL 16 con seguridad por fila (RLS) · Drizzle ORM · Better Auth con 2FA · SeaweedFS (S3) · pg-boss · Docker Compose · Caddy · PWA sin conexión",
+      "link": [
+        "levanteapp.grkzn.com (datos de demostración)",
+        "https://levanteapp.grkzn.com"
+      ],
+      "resumen": "Levante es una aplicación web progresiva (PWA) de gestión aduanera que complementa a SIDUNEA. El funcionario registra la carga al pie del avión, desde una tablet, incluso sin señal. El coordinador valida en la oficina y la jefatura ve el día de la aduana mientras ocurre, con reportes en PDF verificables por código QR.",
+      "stats": [
+        [
+          "15/11/2026",
+          "en producción, con HTTPS"
+        ],
+        [
+          "4",
+          "módulos, uno por coordinación"
+        ],
+        [
+          "[N]",
+          "documentos de transporte registrados [confirmar]"
+        ]
+      ],
+      "reto": [
+        "El control de carga se llevaba en papel y hojas de Excel por vuelo.",
+        "Las fotos de la mercancía quedaban en el celular personal del funcionario.",
+        "La validación iba por correo y PDF sueltos, y los reportes mensuales tardaban días.",
+        "La información de cada operación es sensible: cada organización solo debe ver lo suyo."
+      ],
+      "solucion": [
+        [
+          "En el campo",
+          [
+            "Lista de verificación en tablet, un toque por pallet: llegó, sobrante, faltante o dañado.",
+            "Fotos asociadas al pallet o a la guía.",
+            "Funciona sin conexión: guarda todo en la tablet y sincroniza cuando vuelve la señal.",
+            "Modo de alto contraste para trabajar a pleno sol y botones grandes para usar con guantes."
+          ]
+        ],
+        [
+          "En la oficina",
+          [
+            "Un módulo por coordinación: Control de Carga, Rayos X, Análisis de Riesgo y Paneles y reportes, con un asistente de IA en preparación.",
+            "Análisis de riesgo que contrasta el manifiesto con el arancel y los tributos en juego.",
+            "Panel de la jefatura con indicadores del día y del mes, pendientes por coordinación y novedades.",
+            "Reportes diarios y comparativos en PDF y Excel, generados en segundo plano."
+          ]
+        ],
+        [
+          "Seguridad y trazabilidad",
+          [
+            "Plataforma multi-organización: cada aduana o agencia ve solo sus datos, con aislamiento en la propia base de datos (RLS).",
+            "Roles y permisos por módulo, acción y alcance; verificación en dos pasos para jefes y administradores; auditoría de quién hizo qué y cuándo.",
+            "Reportes verificables: cualquiera escanea el QR del PDF y comprueba emisor, fecha y huella; si el documento fue modificado, no coincide."
+          ]
+        ],
+        [
+          "Integración",
+          [
+            "Consume la API de El Renglón para tasas del BCV, arancel, liquidación de tributos, validación del importador y noticias de comercio exterior."
+          ]
+        ]
+      ],
+      "resultados": [
+        "En producción desde el 15/11/2026, desplegado con Docker detrás de Caddy con HTTPS.",
+        "Reportes verificables por QR y aislamiento de datos por organización desde el primer día.",
+        "Cifras de uso y aduanas o agencias en piloto: [confirmar]"
+      ],
+      "nota": "Capturas del sitio público, con datos y usuarios de demostración.",
+      "imagenes": [
+        {
+          "archivo": "levante-01-inicio.jpg",
+          "pie": "Portada: «El control aduanero, en tiempo real y desde el campo»"
+        },
+        {
+          "archivo": "levante-02-papel-vs-levante.jpg",
+          "pie": "Del papel al dato validado: cómo se trabajaba antes y cómo con Levante"
+        },
+        {
+          "archivo": "levante-03-captura-en-campo.jpg",
+          "pie": "Captura por pallet, con alto contraste, sin conexión y botones grandes"
+        },
+        {
+          "archivo": "levante-04-modulos.jpg",
+          "pie": "Un módulo por coordinación: Control de Carga, Rayos X, Riesgo, Paneles e IA"
+        },
+        {
+          "archivo": "levante-05-panel-jefatura.jpg",
+          "pie": "Panel de la jefatura con indicadores del día (datos de demostración)"
+        },
+        {
+          "archivo": "levante-06-seguridad.jpg",
+          "pie": "Datos aislados, roles, dos pasos, auditoría y trabajo sin conexión"
+        },
+        {
+          "archivo": "levante-07-verificar-reporte-qr.jpg",
+          "pie": "Verificación pública de un reporte por QR"
+        }
+      ],
+      "visor": {
+        "nombre": "Levante",
+        "imagen": "levante-01-inicio.jpg",
+        "dato": "15/11/2026",
+        "dato_texto": "en producción, con HTTPS",
+        "grupo": "Startup",
+        "herramientas": "Next.js 16 · TypeScript · PostgreSQL 16 con seguridad por fila (RLS) · Drizzle ORM"
+      }
+    },
+    {
+      "slug": "el-renglon",
+      "n": "05",
+      "group": "startup",
+      "eyebrow": "Proyecto propio · Información fiscal abierta",
+      "title": "El Renglón: ecosistema abierto de información fiscal venezolana",
+      "short": "Proyecto propio con colegas: IVA, tasas del BCV, arancel, calendario y API pública.",
+      "cliente": "Proyecto propio, desarrollado junto a un equipo de colegas",
+      "rol": "Cofundador · desarrollador y especialista de negocio",
+      "periodo": "2026 · en producción desde el 30/09/2026",
+      "tools": "Next.js 16 · TypeScript · PostgreSQL 16 · Docker · Caddy · PM2 · Metabase · OpenAPI/Swagger · Flutter · Kotlin · PWA",
+      "link": [
+        "elrenglonve.org",
+        "https://elrenglonve.org"
+      ],
+      "resumen": "El Renglón responde, en un solo lugar y con su base legal, cómo tributa cada producto en Venezuela: si lleva IVA y a qué alícuota, la tasa oficial del BCV, el arancel de aduanas, el calendario tributario según el RIF y dónde comprarlo más barato. Es gratis para el público. Para empresas y desarrolladores ofrece una API con clave.",
+      "stats": [
+        [
+          "3,9 M",
+          "filas de datos fiscales detrás de la API"
+        ],
+        [
+          "400+",
+          "publicaciones históricas del BCV"
+        ],
+        [
+          "12–19",
+          "cadenas en el comparador de precios"
+        ],
+        [
+          "[N]",
+          "consultas a la API al mes [confirmar]"
+        ]
+      ],
+      "reto": [
+        "La información fiscal venezolana está dispersa entre Gacetas, el BCV, el SENIAT y el arancel, y cambia con frecuencia.",
+        "Comerciantes, contadores y desarrolladores repiten la misma consulta a mano: ¿esto lleva IVA?, ¿a qué tasa convierto?, ¿cuándo me toca declarar?",
+        "No había una fuente abierta y homologada que otros sistemas pudieran consumir."
+      ],
+      "solucion": [
+        [
+          "Módulos",
+          [
+            "Clasificador de IVA: exento, 8 %, 16 % o 16 % + 15 % de consumo suntuario, siempre con el artículo de la ley que lo respalda.",
+            "Tasas del BCV: dólar y euro, y referencia del dólar de mercado (USDT) marcada como no oficial.",
+            "Arancel de aduanas (Decreto 4.944 y sus reformas), con detección de la partida a partir de la descripción.",
+            "Calendario tributario por RIF, días inhábiles y validación del RIF.",
+            "Comparador de precios, noticias de 10 medios actualizadas cada hora, avisos push y analítica de uso."
+          ]
+        ],
+        [
+          "Plataforma de datos",
+          [
+            "PostgreSQL con 87 tablas y unos 3,9 millones de filas.",
+            "Tareas programadas que leen el BCV tres veces al día, recogen noticias y recorren las tiendas del comparador.",
+            "Metabase de solo lectura para el análisis interno."
+          ]
+        ],
+        [
+          "API pública",
+          [
+            "REST con clave (X-API-Key), permisos por módulo y límite de consultas por minuto.",
+            "Documentación en Swagger, montos devueltos como texto decimal exacto y sin registro del contenido de las consultas.",
+            "La consumen la app Android de El Renglón (Flutter, con widgets de la tasa) y Levante."
+          ]
+        ]
+      ],
+      "resultados": [
+        "En producción desde el 30/09/2026, con HTTPS, panel de administración con verificación en dos pasos y respaldos verificados.",
+        "Visitas, descargas de la app y claves de API emitidas: [confirmar]"
+      ],
+      "nota": "Capturas del sitio público y de los diseños, sin datos de usuarios reales.",
+      "imagenes": [
+        {
+          "archivo": "renglon-01-inicio.jpg",
+          "pie": "Portada: «Cómo tributa cada renglón», con la tasa del BCV del día"
+        },
+        {
+          "archivo": "renglon-02-comparador-precios.jpg",
+          "pie": "Comparador de precios: buscador, categorías y cadenas consultadas"
+        },
+        {
+          "archivo": "renglon-03-api-swagger.jpg",
+          "pie": "Documentación de la API en Swagger"
+        },
+        {
+          "archivo": "renglon-04-consulta-iva-calendario.jpg",
+          "pie": "Diseño de la consulta gratuita: IVA con base legal y calendario"
+        },
+        {
+          "archivo": "renglon-05-identidad-de-marca.jpg",
+          "pie": "Propuesta de identidad de marca"
+        }
+      ],
+      "visor": {
+        "nombre": "El Renglón",
+        "imagen": "renglon-01-inicio.jpg",
+        "dato": "3,9 M",
+        "dato_texto": "filas de datos fiscales detrás de la API",
+        "grupo": "Startup",
+        "herramientas": "Next.js 16 · TypeScript · PostgreSQL 16 · Docker"
+      }
+    }
+  ],
+  "servicios": [
+    {
+      "n": "01",
+      "titulo": "Data Warehouse e ingeniería de datos",
+      "descripcion": "Réplica de tus fuentes, modelado y refresco programado, con cada tabla validada contra el origen.",
+      "incluye": [
+        "Réplica desde Oracle, PostgreSQL y APIs",
+        "Modelado y vistas materializadas para consultas rápidas",
+        "Refresco programado con bitácora",
+        "Control de calidad: conteos y sumas contra el origen"
+      ],
+      "ideal_para": "Organizaciones con datos repartidos en varios sistemas que nunca se han cruzado.",
+      "ejemplo": "SIRUMATEK: 6 fuentes y 30 M de filas en Oracle 19c",
+      "caso": "sirumatek",
+      "stack": "Oracle 19c · PostgreSQL · SQL · Python · Airflow",
+      "sub_servicios": [
+        "Replicación en tiempo real con captura de cambios (Debezium y Kafka)",
+        "Cargas por lote en ventanas nocturnas",
+        "Modelado dimensional y data marts",
+        "Vistas materializadas con refresco programado",
+        "Control de calidad: conteos y sumas contra el origen",
+        "Migración entre motores: MySQL y PostgreSQL a Oracle",
+        "Monitoreo de la réplica con Prometheus y Grafana",
+        "Orquestación de flujos con Airflow"
+      ]
+    },
+    {
+      "n": "02",
+      "titulo": "Tableros de BI y puesta en marcha",
+      "descripcion": "Tableros por pestañas (resumen, detalle y ficha 360°) y la plataforma de BI configurada y operando.",
+      "incluye": [
+        "Metabase, StarBI/Vividime, Power BI, Grafana o Superset",
+        "Permisos por región, área o cliente",
+        "Exportación a Excel, CSV y PDF, y enlaces públicos seguros",
+        "Instalación, traducción, usuarios y rendimiento de la plataforma"
+      ],
+      "ideal_para": "Gerencias que necesitan cifras confiables en un solo lugar.",
+      "ejemplo": "SENIAT: 8 tableros replicados por región",
+      "caso": "seniat",
+      "stack": "Metabase · StarBI · Power BI · Grafana · Superset",
+      "sub_servicios": [
+        "Tableros por pestañas: resumen, detalle y ficha 360°",
+        "Réplica de tableros por región, área o cliente",
+        "Permisos por colección y enlaces públicos con clave",
+        "Migración entre plataformas (de Metabase a StarBI)",
+        "Puesta en marcha: instalación, traducción y roles",
+        "Rendimiento y exportación a PDF, Excel y CSV",
+        "Catálogo de tableros con la ficha de cada uno",
+        "Capacitación y cursos para el equipo"
+      ]
+    },
+    {
+      "n": "03",
+      "titulo": "Inteligencia fiscal",
+      "descripcion": "Cruces de padrones, declaraciones y pagos para saber dónde se pierde recaudación.",
+      "incluye": [
+        "Brecha de registro: quién no está inscrito",
+        "Brecha de declaración: quién no declara",
+        "Brecha de veracidad: indicios de subdeclaración",
+        "Brecha de pago: quién debe, cuánto y desde cuándo"
+      ],
+      "ideal_para": "Administraciones tributarias nacionales y municipales.",
+      "ejemplo": "Brechas fiscales para las alcaldías de SIGAT",
+      "caso": "sirumatek",
+      "stack": "Oracle · SQL · Metabase · StarBI",
+      "sub_servicios": [
+        "Brecha de registro: quién no está inscrito",
+        "Brecha de declaración: quién no declara",
+        "Brecha de veracidad: indicios de subdeclaración",
+        "Brecha de pago: quién debe, cuánto y desde cuándo",
+        "Cruce de padrones nacionales, municipales y parafiscales",
+        "Montos en dólares con la tasa oficial del BCV",
+        "Listados priorizados para fiscalización",
+        "Prospección de contribuyentes potenciales"
+      ]
+    },
+    {
+      "n": "04",
+      "titulo": "Automatización de procesos",
+      "descripcion": "Motores de reglas y conciliación que reemplazan trabajo manual repetitivo, con registro de cada operación.",
+      "incluye": [
+        "Motores de reglas y conciliación automática",
+        "Bots de Telegram para operar y consultar",
+        "Tareas desatendidas con PM2, cron y colas",
+        "Auditoría de quién hizo qué y cuándo"
+      ],
+      "ideal_para": "Áreas donde un equipo repite a mano la misma operación miles de veces.",
+      "ejemplo": "DataX para la tesorería nacional",
+      "caso": "datax",
+      "stack": "NestJS · Next.js · PM2 · Telegram Bot API",
+      "sub_servicios": [
+        "Conciliación por reglas, con prorrateo entre partidas",
+        "Avance automático de expedientes a validación",
+        "Reasignación de carga y medición de productividad",
+        "Bots de Telegram para operar y consultar",
+        "Tareas desatendidas con PM2, cron y colas",
+        "Auditoría completa y bajas lógicas",
+        "Cruces con APIs externas para certificar datos",
+        "Tableros para detectar cuellos de botella"
+      ]
+    },
+    {
+      "n": "05",
+      "titulo": "APIs y desarrollo de producto",
+      "descripcion": "De la base de datos a la API documentada y la aplicación, listo para producción.",
+      "incluye": [
+        "APIs REST con OpenAPI/Swagger, claves y límites de uso",
+        "Aplicaciones web y PWA que funcionan sin conexión",
+        "Seguridad multi-organización, dos pasos y auditoría",
+        "Despliegue con Docker, Caddy y HTTPS"
+      ],
+      "ideal_para": "Startups y empresas que necesitan salir a producción con un producto completo.",
+      "ejemplo": "El Renglón y Levante",
+      "caso": "el-renglon",
+      "stack": "Next.js · NestJS · PostgreSQL · Docker · Flutter",
+      "sub_servicios": [
+        "APIs REST documentadas con OpenAPI/Swagger",
+        "Claves, permisos por módulo y límites de uso",
+        "Aplicaciones web y PWA que funcionan sin conexión",
+        "Plataformas multi-organización con seguridad por fila",
+        "Verificación en dos pasos y reportes verificables por QR",
+        "Aplicaciones móviles con Flutter",
+        "Despliegue con Docker, Caddy y HTTPS",
+        "Servidores MCP para consultar datos desde asistentes de IA"
+      ]
+    }
+  ],
+  "otros_proyectos": [
+    {
+      "nombre": "APP Visitas SENIAT",
+      "cliente": "SENIAT",
+      "descripcion": "Control de visitantes en las sedes: entrada y salida con código QR, funcionarios anfitriones, cola por destino y kiosco de auto-registro.",
+      "stack": "Laravel · PostgreSQL"
+    },
+    {
+      "nombre": "SIRCOE",
+      "cliente": "SENIAT",
+      "descripcion": "Sistema de Incorporación de Contribuyentes Especiales; desarrollo, despliegue y mantenimiento a cargo de la Coordinación de Ciencia de Datos.",
+      "stack": "[confirmar stack]"
+    },
+    {
+      "nombre": "App Móvil SENIAT (backend)",
+      "cliente": "SENIAT",
+      "descripcion": "Supervisión del backend de la aplicación móvil oficial y documentación de sus APIs.",
+      "stack": "[confirmar stack]"
+    },
+    {
+      "nombre": "Análisis de facturación electrónica",
+      "cliente": "SENIAT",
+      "descripcion": "Estudio de la base Oracle del sistema de facturación electrónica para detectar anomalías y patrones.",
+      "stack": "Oracle · Python"
+    },
+    {
+      "nombre": "Servidor MCP para StarBI",
+      "cliente": "SIRUMATEK",
+      "descripcion": "Servidor MCP propio, con 14 herramientas, para consultar StarBI desde asistentes de IA; solo lectura por defecto.",
+      "stack": "Node.js · TypeScript · MCP"
+    }
+  ],
+  "metodo": {
+    "pasos": [
+      {
+        "k": "01",
+        "name": "Origen",
+        "tag": "Lectura sin tocar la operación",
+        "title": "Leo los sistemas de origen sin tocar la operación",
+        "text": "Me conecto a las bases de los sistemas que ya usas (ERP, sistemas tributarios, plataformas web) con usuarios de solo lectura, y recibo por lote lo que llega en archivos. Antes de replicar nada, acuerdo la retención del registro de transacciones con quien administra cada base.",
+        "tech": [
+          "MySQL 8",
+          "PostgreSQL y PostGIS",
+          "Archivos por lote"
+        ],
+        "why": "El sistema que atiende al público no se entera: nadie lanza consultas pesadas contra producción."
+      },
+      {
+        "k": "02",
+        "name": "Captura de cambios",
+        "tag": "Cada cambio, en segundos",
+        "title": "Capturo cada cambio en el momento en que ocurre",
+        "text": "Hago una carga inicial completa y, a partir de ahí, leo el registro de transacciones de cada base. Cada alta, modificación o baja se convierte en un evento con su operación y su marca de tiempo de origen.",
+        "tech": [
+          "Debezium",
+          "binlog de MySQL",
+          "WAL de PostgreSQL"
+        ],
+        "why": "Los datos llegan en segundos, no al día siguiente, y sin recorrer tablas completas."
+      },
+      {
+        "k": "03",
+        "name": "Cola de mensajes",
+        "tag": "Nada se pierde si algo cae",
+        "title": "Los cambios esperan en cola si el destino no está disponible",
+        "text": "Cada tabla tiene su propio tópico. Si el almacén se detiene por mantenimiento o por una falla, los cambios se acumulan en orden y se aplican cuando vuelve; ninguno se pierde ni se duplica.",
+        "tech": [
+          "Apache Kafka",
+          "Kafka Connect"
+        ],
+        "why": "Una caída del almacén se convierte en una espera, no en una pérdida de datos."
+      },
+      {
+        "k": "04",
+        "name": "Almacén espejo",
+        "tag": "Copia fiel con control",
+        "title": "Escribo una copia fiel, con columnas de control",
+        "text": "Los cambios se aplican en esquemas espejo, uno por sistema de origen. Cada fila guarda qué operación la produjo y cuándo ocurrió en el origen, para poder auditar cualquier diferencia.",
+        "tech": [
+          "Conector JDBC Sink",
+          "Oracle Database 19c",
+          "ASM y Grid Infrastructure"
+        ],
+        "why": "Siempre se puede explicar de dónde salió cada cifra y cuándo cambió."
+      },
+      {
+        "k": "05",
+        "name": "Transformación",
+        "tag": "Data marts al día",
+        "title": "Integro y modelo los datos para el análisis",
+        "text": "Unifico al contribuyente con un identificador fiscal único, convierto montos con la tasa oficial del BCV, aplico clasificadores y geografía, y construyo data marts como vistas materializadas. Un job programado las refresca cada madrugada y deja bitácora.",
+        "tech": [
+          "SQL",
+          "Vistas materializadas",
+          "Job programado de las 03:00"
+        ],
+        "why": "El cálculo pesado se hace una vez por corte; los tableros abren en segundos."
+      },
+      {
+        "k": "06",
+        "name": "Consumo y control",
+        "tag": "Cifras que cuadran",
+        "title": "Publico solo lo que cuadra con el origen",
+        "text": "Antes de publicar un corte, comparo conteos y sumas contra el origen. Si algo no cuadra, la vista no se publica y los tableros siguen mostrando el último corte bueno. Los tableros leen con usuarios de solo lectura y la réplica se vigila de forma continua.",
+        "tech": [
+          "Metabase",
+          "StarBI",
+          "Prometheus",
+          "Grafana"
+        ],
+        "why": "Nadie toma decisiones con cifras a medias."
+      }
+    ],
+    "seguir_un_dato": [
+      {
+        "n": "01",
+        "t": "Se registra el pago",
+        "layer": "Origen",
+        "code": "tabla  portal.pagos\nrif       J-00000000-0\nconcepto  Actividad económica · nov\nmonto     1.250,00 Bs\nhora      09:58:14",
+        "note": "Un contribuyente paga en el portal web de su alcaldía."
+      },
+      {
+        "n": "02",
+        "t": "Se captura el cambio",
+        "layer": "Captura",
+        "code": "evento    alta (c)\norigen    portal.pagos\nts_origen 09:58:14.212\nposición  5.194.293",
+        "note": "Debezium lee el registro de transacciones y emite un evento."
+      },
+      {
+        "n": "03",
+        "t": "Entra en la cola",
+        "layer": "Cola",
+        "code": "tópico    portal.pagos\npartición 2\nespera    0,1 s",
+        "note": "Kafka lo guarda en orden hasta que el almacén lo recibe."
+      },
+      {
+        "n": "04",
+        "t": "Llega al almacén",
+        "layer": "Espejo",
+        "code": "ESPEJO_PORTAL.PAGOS\n+ OP        = 'c'\n+ TS_ORIGEN = 09:58:14.212",
+        "note": "Se escribe en el esquema espejo con sus columnas de control."
+      },
+      {
+        "n": "05",
+        "t": "Se integra",
+        "layer": "Integración",
+        "code": "contribuyente  #000123 (RIF único)\nmunicipio      [municipio]\nmonto USD      ≈ 25,00 (tasa ilustrativa)",
+        "note": "Se une al contribuyente único y se convierte a dólares con la tasa del BCV."
+      },
+      {
+        "n": "06",
+        "t": "Se recalcula la deuda",
+        "layer": "Data mart",
+        "code": "MV_DEUDA_CONTRIBUYENTE\ndeuda      1.250,00 → 0,00 Bs\nbrecha     pago al día\ncorte      próximo 03:00",
+        "note": "En el siguiente corte, la vista de deuda y la brecha de pago se actualizan."
+      },
+      {
+        "n": "07",
+        "t": "Lo ve el tablero",
+        "layer": "Tablero",
+        "code": "Ficha 360° · J-00000000-0\núltimo pago  12/12 · 1.250,00 Bs\nsemáforo     rojo → verde",
+        "note": "El fiscal abre la ficha y ve el pago y la deuda ya conciliados."
+      }
+    ],
+    "incidentes": [
+      {
+        "titulo": "La réplica se corta",
+        "situacion": "Falla la red o el almacén entra en mantenimiento.",
+        "que_pasa": "Los cambios esperan en la cola, en orden.",
+        "tableros": "Los tableros siguen con el último corte bueno.",
+        "despues": "Al volver, la cola se vacía sola y la réplica se pone al día."
+      },
+      {
+        "titulo": "Llega una ráfaga",
+        "situacion": "Cierre de mes: el volumen de cambios se multiplica por cinco.",
+        "que_pasa": "La cola absorbe el pico sin frenar los sistemas de origen.",
+        "tableros": "Nada cambia para quien consulta.",
+        "despues": "La réplica recupera el ritmo en minutos."
+      },
+      {
+        "titulo": "Las cifras no cuadran",
+        "situacion": "El control encuentra una diferencia de conteos o sumas.",
+        "que_pasa": "La vista afectada no se publica y se genera una alerta.",
+        "tableros": "Se mantiene el último corte bueno.",
+        "despues": "Se re-sincroniza la tabla y se vuelve a comparar antes de publicar."
+      }
+    ],
+    "ventanas": [
+      {
+        "cuando": "Todo el día",
+        "nombre": "Operación diaria",
+        "texto": "La réplica corre continua; los tableros leen el corte de la madrugada."
+      },
+      {
+        "cuando": "00:00 – 03:00",
+        "nombre": "Ventana nocturna",
+        "texto": "Llegan las cargas por lote y a las 03:00 se refrescan los data marts."
+      },
+      {
+        "cuando": "Día 1 del mes",
+        "nombre": "Recálculo mensual",
+        "texto": "Se carga el padrón nacional completo (30 millones de filas) y se recalculan las brechas."
+      }
+    ],
+    "fases": [
+      {
+        "fase": "0",
+        "nombre": "Preparación",
+        "texto": "Accesos, rutas de red, usuarios de réplica y de lectura, y el servidor de destino listo.",
+        "criterio_salida": "Bases accesibles y red habilitada."
+      },
+      {
+        "fase": "1",
+        "nombre": "Réplica",
+        "texto": "Carga inicial y réplica continua de las primeras fuentes, con conciliación contra el origen.",
+        "criterio_salida": "Cifras conciliadas y 3 días estables."
+      },
+      {
+        "fase": "2",
+        "nombre": "Data marts",
+        "texto": "Vistas materializadas, refresco nocturno con bitácora e índices para los tableros.",
+        "criterio_salida": "3 noches seguidas sin errores."
+      },
+      {
+        "fase": "3",
+        "nombre": "Tableros",
+        "texto": "Tableros en la plataforma del cliente con una unidad piloto; el cliente certifica las cifras.",
+        "criterio_salida": "Cifras certificadas y piloto conforme."
+      },
+      {
+        "fase": "4",
+        "nombre": "Estabilización",
+        "texto": "Monitoreo, entrega de accesos y documentación, y transferencia al equipo.",
+        "criterio_salida": "Acta de aceptación."
+      }
+    ]
+  },
+  "simulacion": {
+    "nota": "Cifras ilustrativas; ver la lógica en sitio/Metodo.html (bloque script)",
+    "fuentes": [
+      "Núcleo tributario",
+      "Parafiscal",
+      "Portal web municipal",
+      "Portal web estatal",
+      "Censos"
+    ],
+    "caudal_base_filas_s": [
+      251,
+      108,
+      271,
+      167,
+      42
+    ],
+    "capacidad_aplicacion_filas_s": 1400,
+    "vistas_dwh_mart": 37,
+    "refresco": "03:00",
+    "padron_filas": "30 M",
+    "escenarios": [
+      "Operación diaria",
+      "Ventana nocturna 03:00",
+      "Recálculo mensual"
+    ],
+    "incidentes": [
+      "Cortar réplica",
+      "Ráfaga ×5",
+      "Provocar descuadre"
+    ]
+  },
+  "pendientes": {
+    "confirmar": [
+      "Fechas reales de cada caso (SENIAT, SIRUMATEK, DataX)",
+      "SIRONT v1: 15 módulos y 43 M de planillas",
+      "Cifras de impacto de las casillas [N]",
+      "Testimonios de clientes",
+      "Si la web se firma como Datax"
+    ],
+    "imagenes_retenidas_por_permiso": [
+      "sirumatek-01..09 (cifras reales del cliente)",
+      "datax-03-siront-reportes-cierre.jpg (montos del Tesoro)"
+    ]
+  }
+}

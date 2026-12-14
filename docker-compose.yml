@@ -1,0 +1,56 @@
+# Producción en el VPS:  docker compose up -d --build
+# Solo la base de datos para desarrollar:  docker compose up -d db
+name: portafolio
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: portafolio
+      POSTGRES_USER: portafolio
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Define POSTGRES_PASSWORD en .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5432:5432"   # solo accesible desde la propia máquina
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U portafolio"]
+      interval: 10s
+      retries: 5
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      NUXT_DATABASE_URL: postgres://portafolio:${POSTGRES_PASSWORD}@db:5432/portafolio
+      NUXT_APP_SECRET: ${NUXT_APP_SECRET:?Define NUXT_APP_SECRET en .env}
+      NUXT_ADMIN_EMAIL: ${NUXT_ADMIN_EMAIL:-}
+      NUXT_ADMIN_PASSWORD: ${NUXT_ADMIN_PASSWORD:-}
+      NUXT_ADMIN_NOMBRE: ${NUXT_ADMIN_NOMBRE:-Administrador}
+    volumes:
+      - archivos:/app/storage
+    expose:
+      - "3000"
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on: [app]
+    environment:
+      DOMINIO: ${DOMINIO:-localhost}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  pgdata:
+  archivos:
+  caddy_data:
+  caddy_config:

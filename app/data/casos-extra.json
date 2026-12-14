@@ -1,0 +1,23 @@
+{
+  "seniat": {
+    "anchas": [1, 2, 3, 5, 6, 7, 9, 10]
+  },
+  "sirumatek": {},
+  "datax": {
+    "logo": {
+      "alt": "Logotipo de Datax",
+      "archivo": "datax-01-logo-datax.png",
+      "alto": 44,
+      "caja": true
+    }
+  },
+  "levante": {},
+  "el-renglon": {
+    "logo": {
+      "alt": "Logotipo de El Renglón",
+      "claro": "renglon-00-logo-fondo-claro.png",
+      "oscuro": "renglon-00-logo-fondo-oscuro.png",
+      "alto": 46
+    }
+  }
+}
