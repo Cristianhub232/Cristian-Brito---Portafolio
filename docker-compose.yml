@@ -30,6 +30,7 @@ services:
       NUXT_ADMIN_EMAIL: ${NUXT_ADMIN_EMAIL:-}
       NUXT_ADMIN_PASSWORD: ${NUXT_ADMIN_PASSWORD:-}
       NUXT_ADMIN_NOMBRE: ${NUXT_ADMIN_NOMBRE:-Administrador}
+      NUXT_PUBLIC_SITE_URL: https://${DOMINIO:-localhost}
     volumes:
       - archivos:/app/storage
     expose:

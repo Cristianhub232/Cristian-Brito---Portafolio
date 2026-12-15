@@ -5,6 +5,10 @@ useSeoMeta({
   title: 'Proyectos',
   description: 'Cinco casos en producción: tres para instituciones gubernamentales (SENIAT, SIRUMATEK, DataX) y dos startups (Levante y El Renglón), más otros proyectos.'
 })
+useCompartir({
+  titulo: 'Proyectos · Cristian Brito',
+  descripcion: 'Cinco casos en producción: tres para instituciones gubernamentales (SENIAT, SIRUMATEK, DataX) y dos startups (Levante y El Renglón), más otros proyectos.'
+})
 
 // Casos agrupados por sector, en el orden del diseño
 const grupos = [

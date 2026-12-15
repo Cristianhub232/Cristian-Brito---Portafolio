@@ -50,10 +50,15 @@ const whatsapp = enlaceWhatsApp(`Hola Cristian, vi el caso ${caso.visor.nombre} 
 
 useSeoMeta({
   title: caso.title,
-  description: caso.short,
-  ogTitle: `${caso.title} · Cristian Brito`,
-  ogDescription: caso.short,
-  ogImage: `/img/${caso.visor.imagen}`
+  description: caso.short
+})
+// Vista previa al compartir: imagen propia del caso si existe y no muestra datos reales;
+// si no, la general del portafolio (las capturas de SENIAT, SIRUMATEK y Levante no sirven).
+const imagenCompartir: Record<string, string> = { datax: 'og-datax.png', 'el-renglon': 'og-el-renglon.png' }
+useCompartir({
+  titulo: `${caso.title} · Cristian Brito`,
+  descripcion: caso.short,
+  imagen: imagenCompartir[caso.slug]
 })
 </script>
 

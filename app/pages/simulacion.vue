@@ -6,8 +6,11 @@ const { perfil, metodo } = useContenido()
 useSeoMeta({
   title: 'Simulación',
   description: 'Simulación en vivo de réplica y Data Warehouse: corta la réplica, lanza una ráfaga o provoca un descuadre y mira cómo responde el sistema. El método en seis pasos, de la fuente a la decisión.',
-  ogTitle: 'Simulación · Cristian Brito',
-  ogDescription: 'Mira cómo viaja el dato, en tiempo real.'
+})
+useCompartir({
+  titulo: 'Simulación · Cristian Brito',
+  descripcion: 'Mira cómo viaja el dato, en tiempo real.',
+  imagen: 'og-simulacion.png'
 })
 
 // Estilos en línea de la rejilla 2×2 de cifras (igual que el diseño).

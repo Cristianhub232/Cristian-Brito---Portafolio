@@ -8,6 +8,10 @@ useSeoMeta({
   title: 'Contacto',
   description: 'Cuéntame qué proceso o qué datos quieres ordenar. Te respondo por WhatsApp o por correo con preguntas concretas y un primer diagnóstico, sin compromiso.'
 })
+useCompartir({
+  titulo: 'Contacto · Cristian Brito',
+  descripcion: 'Cuéntame qué proceso o qué datos quieres ordenar. Te respondo por WhatsApp o por correo con preguntas concretas y un primer diagnóstico, sin compromiso.'
+})
 
 // El texto visible del enlace de LinkedIn es el identificador del perfil
 const usuarioLinkedIn = perfil.linkedin.replace(/\/+$/, '').split('/').pop()

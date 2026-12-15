@@ -3,10 +3,11 @@ const { perfil, casos, servicios, cifras_portada } = useContenido()
 
 useSeoMeta({
   title: 'Ingeniero de datos',
-  description: 'Réplica, Data Warehouse, tableros y automatización para datos fiscales y tributarios. Gobierno y startups en Venezuela.',
-  ogTitle: 'Cristian Brito · Ingeniero de datos',
-  ogDescription: 'Datos fiscales en los que se puede confiar.',
-  ogImage: '/img/seniat-04-facturacion-mapa-region.jpg'
+  description: 'Réplica, Data Warehouse, tableros y automatización para datos fiscales y tributarios. Gobierno y startups en Venezuela.'
+})
+useCompartir({
+  titulo: 'Cristian Brito · Ingeniero de datos',
+  descripcion: 'Réplica, Data Warehouse, tableros y automatización para datos fiscales y tributarios en Venezuela.'
 })
 
 // Visor de casos

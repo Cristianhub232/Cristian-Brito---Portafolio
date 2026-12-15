@@ -8,6 +8,10 @@ useSeoMeta({
   title: 'Servicios',
   description: 'Cinco líneas de servicio: Data Warehouse, tableros de BI, inteligencia fiscal, automatización de procesos y APIs. Cada una respaldada por un proyecto en producción.'
 })
+useCompartir({
+  titulo: 'Servicios · Cristian Brito',
+  descripcion: 'Cinco líneas de servicio: Data Warehouse, tableros de BI, inteligencia fiscal, automatización de procesos y APIs. Cada una respaldada por un proyecto en producción.'
+})
 
 // Pestañas de líneas de servicio; ?linea=01..05 preselecciona una (la portada enlaza así)
 const route = useRoute()

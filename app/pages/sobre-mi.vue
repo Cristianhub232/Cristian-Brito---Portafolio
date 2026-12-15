@@ -6,8 +6,11 @@ const { trayectoria, herramientas } = extra.sobre_mi
 
 useSeoMeta({
   title: 'Sobre mí',
-  description: 'Cristian Giovanni Brito, ingeniero de datos especializado en información fiscal y tributaria: trayectoria en el SENIAT, Grupo Kaizen, DataX y El Renglón, y herramientas con las que trabajo.',
-  ogImage: `/img/${perfil.foto}`
+  description: 'Cristian Giovanni Brito, ingeniero de datos especializado en información fiscal y tributaria: trayectoria en el SENIAT, Grupo Kaizen, DataX y El Renglón, y herramientas con las que trabajo.'
+})
+useCompartir({
+  titulo: 'Sobre mí · Cristian Brito',
+  descripcion: 'Ingeniero de datos especializado en información fiscal y tributaria: SENIAT, Grupo Kaizen, DataX y El Renglón.'
 })
 
 const ficha = [

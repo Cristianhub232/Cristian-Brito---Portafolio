@@ -46,6 +46,11 @@ export default defineNuxtConfig({
     adminEmail: '',
     adminPassword: '',
     adminNombre: 'Administrador',
+    public: {
+      // URL pública del sitio, sin barra final (NUXT_PUBLIC_SITE_URL). Se usa en las
+      // etiquetas de vista previa (og:url, og:image), que deben ser absolutas.
+      siteUrl: ''
+    },
     session: {
       maxAge: 60 * 60 * 8, // 8 horas
       cookie: { sameSite: 'lax' }
